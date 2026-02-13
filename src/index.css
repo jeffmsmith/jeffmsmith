@@ -1,5 +1,83 @@
-body {
-  margin: 0;
-  padding: 0;
-  font-family: 'Times New Roman', Times, serif;
+@import 'tailwindcss';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media screen {
+  .page-container {
+    width: 210mm; /* DIN A4 width */
+    min-height: 297mm; /* DIN A4 height */
+    margin: 20px auto;
+    padding: 20mm;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  /* Space between multiple pages */
+  .page-container + .page-container {
+    margin-top: 20px;
+  }
+}
+
+@page {
+  size: A4 portrait;
+  margin: 0; /* Remove default browser margins */
+}
+
+@media print {
+  /* Hide screen-only elements */
+  .no-print {
+    display: none !important;
+  }
+
+  /* Remove margins from body */
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Ensure colors print correctly */
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  /* Prevent orphans and widows */
+  p,
+  li {
+    orphans: 3;
+    widows: 3;
+  }
+
+  .page-container {
+    width: 210mm;
+    height: 297mm;
+    margin: 0;
+    padding: 20mm;
+    page-break-after: always;
+  }
+
+  /* Don't force break after last page */
+  .page-container:last-child {
+    page-break-after: auto;
+  }
+
+  /* Prevent page breaks inside these elements */
+  .experience-item,
+  .education-item {
+    break-inside: avoid;
+    page-break-inside: avoid; /* Legacy support */
+  }
+
+  /* Prevent breaking after headings */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
 }

@@ -2,6 +2,26 @@
     "name": "Vocation Education",
     "educations": [
         {
+            "school": "Philip Burton via Udemy.com",
+            "course": "70-461, 761: Querying Microsoft SQL Server with Transact-SQL",
+            "completionYear": "2023"
+        },
+        {
+            "school": "Stephen Grider via Udemy",
+            "course": "Modern React with Redux",
+            "completionYear": "2022"
+        },
+        {
+            "school": "Dmitri Nesteruk via Udemy",
+            "course": "Design Patterns in C#,",
+            "completionYear": "2021"
+        },
+        {
+            "school": "Stephen Grider via Udemy",
+            "course": "Docker and Kubernetes: The Complete Guide,",
+            "completionYear": "2020"
+        },
+        {
             "school": "A Cloud Guru via Udemy",
             "course": "AWS Certified Solutions Architect - Associate",
             "completionYear": "2018"
