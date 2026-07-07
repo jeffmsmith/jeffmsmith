@@ -1,0 +1,15 @@
+{
+  "name": "Areas of Expertise",
+  "expertise": [
+    "Micro-service architecture",
+    "REST APIs",
+    ".NET services",
+    "Authentication and Authorization",
+    "Front-end web development",
+    "Amazon Web Services (AWS)",
+    "Infrastructure as Code (IAC)",
+    "Clean code refactoring",
+    "Continuous Integration and Continues Delivery (CI/CD)",
+    "Test Automation"
+  ]
+}

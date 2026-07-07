@@ -2,10 +2,27 @@
     "name": "Professional Experience",
     "jobs": [
         {
+            "title": "Lead Software Developer",
+            "employer": "WebMD Health Services",
+            "location": "Portland, OR",
+            "duration": "10/2018 - 1/2026",
+            "accomplishments": [
+                "Provided primary lead developer duties for two on-shore teams and three off-shore teams.",
+                "Provided developer and QA training via in-person and recorded classes, robust documentation, mob programming, and one-on-one coaching.",
+                "Presented with an Open Boarders Award in 2019 for outstanding work with teams in India, Argentina, Vietnam, and others.",
+                "Designed and implemented a telehealth coaching tool using the Zoom API, .NET 8, ReactJS, Material UI, and RabbitMq.",
+                "Designed and implemented a robust API to run multiple health improvement related products that evaluated participants activities over period of time to reach a customized or preset goal. Integrated the health goal API with multiple NodeJS and ReactJS products.",
+                "Integrated, refactored, and maintained device data from external sources; including GoogleFit, Apple HealthKit, Garmin, My Fitness Pal, Strava, Runkeeper, Omron, and others.",
+                "Presented an AI / machine learning sorting system proof-of-concept to optimize the best possible content recommendations to improve a person's health.",
+                "Designed and implemented a custom .NET OAuth2 identity provider service API using the OpenIddict and Microsoft.Identity libraries.",
+                "Maintained and improved a steps tracking competition product where new features were added; such as an email invites for team members, leader boards, translations for 18 languages, and many other performance improvements, third-party device integration and features."
+            ]
+        },
+        {
             "title": "Team Lead",
             "employer": "ShiftWise, Inc.",
             "location": "Portland, OR",
-            "duration": "10/2017 - Current",
+            "duration": "10/2017 - 8/2018",
             "accomplishments": [
                 "Designed and maintained an AWS micro-service immutable infrastructure using HashiCorp Terraform, bash scripts, GitHub, and TravisCI.",
                 "Initiated and managed three teams of five people using Agile Scrum and Kanban.",
