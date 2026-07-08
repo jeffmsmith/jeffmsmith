@@ -1,6 +1,6 @@
 {
   "short_name": "Jeff Smith",
-  "name": "Jeff Smith",
+  "name": "Jeff M. Smith — Software Engineer",
   "icons": [
     {
       "src": "favicon.ico",
@@ -10,6 +10,6 @@
   ],
   "start_url": "./index.html",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#0a0a0a",
+  "background_color": "#0a0a0a"
 }

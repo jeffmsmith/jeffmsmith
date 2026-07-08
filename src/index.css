@@ -1,83 +1,82 @@
-@import 'tailwindcss';
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700&display=swap");
+@import "tailwindcss";
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-@media screen {
-  .page-container {
-    width: 210mm; /* DIN A4 width */
-    min-height: 297mm; /* DIN A4 height */
-    margin: 20px auto;
-    padding: 20mm;
-    background: white;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-  }
-
-  /* Space between multiple pages */
-  .page-container + .page-container {
-    margin-top: 20px;
-  }
+/* Light theme (default) */
+:root {
+    --bg: #f4f4f5;
+    --card: #ffffff;
+    --border: #e5e7eb;
+    --text: #1a1a2e;
+    --text-muted: #6b7280;
+    --accent: #a78bfa;
+    --accent-hover: #8b5cf6;
+    --accent-dim: rgba(167, 139, 250, 0.12);
 }
 
-@page {
-  size: A4 portrait;
-  margin: 0; /* Remove default browser margins */
+/* Dark theme */
+.dark {
+    --bg: #0a0a0a;
+    --card: #111111;
+    --border: #27272a;
+    --text: #e5e5e5;
+    --text-muted: #a3a3a3;
+    --accent: #a78bfa;
+    --accent-hover: #a78bfa;
+    --accent-dim: rgba(167, 139, 250, 0.15);
 }
 
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: "Inter", system-ui, sans-serif;
+    transition:
+        background-color 0.3s,
+        color 0.3s;
+}
+
+.text-accent {
+    color: var(--accent);
+    transition: color 0.2s;
+}
+.text-muted {
+    color: var(--text-muted);
+    transition: color 0.2s;
+}
+.text-muted:hover {
+    color: var(--accent);
+}
+.bg-accent-dim {
+    background-color: var(--accent-dim);
+}
+.border-accent {
+    border-color: var(--accent);
+}
+.top-icon a:hover {
+    color: var(--accent);
+}
+
+.bg-card {
+    background-color: var(--card);
+}
+.text-body {
+    color: var(--text);
+}
+.text-body-muted {
+    color: var(--text-muted);
+}
+.border-card {
+    border-color: var(--border);
+}
+.bg-bg {
+    background-color: var(--bg);
+}
+
+/* Print: ensure white background for print-only content */
 @media print {
-  /* Hide screen-only elements */
-  .no-print {
-    display: none !important;
-  }
-
-  /* Remove margins from body */
-  body {
-    margin: 0;
-    padding: 0;
-  }
-
-  /* Ensure colors print correctly */
-  * {
-    print-color-adjust: exact;
-    -webkit-print-color-adjust: exact;
-  }
-
-  /* Prevent orphans and widows */
-  p,
-  li {
-    orphans: 3;
-    widows: 3;
-  }
-
-  .page-container {
-    width: 210mm;
-    height: 297mm;
-    margin: 0;
-    padding: 20mm;
-    page-break-after: always;
-  }
-
-  /* Don't force break after last page */
-  .page-container:last-child {
-    page-break-after: auto;
-  }
-
-  /* Prevent page breaks inside these elements */
-  .experience-item,
-  .education-item {
-    break-inside: avoid;
-    page-break-inside: avoid; /* Legacy support */
-  }
-
-  /* Prevent breaking after headings */
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
-    break-after: avoid;
-    page-break-after: avoid;
-  }
+    :root {
+        --bg: #ffffff;
+        --card: #ffffff;
+        --text: #1a1a2e;
+        --text-muted: #6b7280;
+    }
 }

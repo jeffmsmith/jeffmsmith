@@ -1,19 +1,19 @@
-import skillsData from './skills.json';
+import skillsData from "./skills.json";
 import Skill from "./Skill.jsx";
 
 export default function Skills() {
-	return (
-		<>
-			<h2 className="text-lg font-poppins font-bold text-top-color">{ skillsData.name }</h2>
-			<div className="border-2 w-20 border-top-color my-3"></div>
+  return (
+    <>
+      <h2 className="text-lg font-poppins font-bold text-accent mb-2">
+        {skillsData.name}
+      </h2>
+      <div className="w-16 h-0.5 bg-accent mb-3"></div>
 
-			<div>
-				{
-					skillsData.skills.map((skill, key) => {
-						return <Skill key={key} skill={skill} />
-					})
-				}
-			</div>
-		</>
-	)
+      <div className="space-y-2">
+        {skillsData.skills.map((skill, key) => (
+          <Skill key={key} skill={skill} />
+        ))}
+      </div>
+    </>
+  );
 }

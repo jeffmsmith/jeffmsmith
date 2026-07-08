@@ -1,20 +1,22 @@
 export default function Job({ job }) {
-    return (
-        <>
-            <div className="flex flex-col mb-2">
-                <p className="text-lg font-bold text-gray-700;">{job.title}</p>
-                <p className="font-semibold text-sm text-gray-700">{job.employer}; {job.location}; {job.duration}</p>
-                <p className="font-semibold text-sm text-gray-700 mt-2 mb-1">Key
-                    Responsibilities</p>
-                <ul className="text-sm list-disc pl-4 space-y-1">
-                    {
-                        job.accomplishments.map((accomplishment, key) => {
-                            return <li key={key}>{accomplishment}</li>;
-                        })
-                    }
-                </ul>
-            </div>
-            <br />
-        </>
-    );
+  return (
+    <div className="experience-item">
+      <div className="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 mb-1">
+        <p className="text-lg font-bold text-body">{job.title}</p>
+        <p className="text-sm font-semibold text-body-muted">{job.duration}</p>
+      </div>
+      <p className="text-sm font-medium text-body-muted mb-1">
+        {job.employer}
+        {job.location ? ` \u00b7 ${job.location}` : ""}
+      </p>
+      <p className="text-sm font-semibold text-accent mb-2">
+        Key Responsibilities
+      </p>
+      <ul className="text-sm text-body-muted space-y-1.5 list-disc list-inside">
+        {job.accomplishments.map((accomplishment, key) => (
+          <li key={key}>{accomplishment}</li>
+        ))}
+      </ul>
+    </div>
+  );
 }

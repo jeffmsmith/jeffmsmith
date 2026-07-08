@@ -1,4 +1,3 @@
-import React from "react";
 import Highlights from "./Highlights.jsx";
 import highlightsData from "./highlights.json";
 import Experience from "./Experience.jsx";
@@ -10,32 +9,33 @@ import Contact from "./Contact.jsx";
 import Skills from "./Skills.jsx";
 
 export default function MainContent() {
-	return (
-		<>
-			<div className="flex flex-col sm:flex-row sm:mt-10">
-				<div className="flex flex-col sm:w-1/3">
-					<div className="py-3 sm:order-none order-4">
-						<Contact></Contact>
-					</div>
-					<div className="py-3 sm:order-none order-3">
-						<Expertise></Expertise>
-					</div>
-					<div className="py-3 sm:order-none order-2">
-						<Skills></Skills>
-					</div>
-					<div className="py-3 sm:order-none order-1">
-						<Education name={educationData.name} educations={educationData.educations}></Education>
-					</div>
-				</div>
-				<div className="flex flex-col sm:w-2/3 order-first sm:order-none sm:-mt-10">
-					<div className="py-3">
-						<Highlights name={highlightsData.name} highlights={highlightsData.highlights}></Highlights>
-					</div>
-					<div className="py-3">
-						<Experience name={experienceData.name} jobs={experienceData.jobs}></Experience>
-					</div>
-				</div>
-			</div>
-		</>
-	);
+  return (
+    <div className="bg-card border border-card rounded-2xl shadow-sm overflow-hidden print:border-0 print:rounded-none print:shadow-none print:bg-white print:overflow-visible">
+      <div className="flex flex-col lg:flex-row">
+        {/* Left sidebar */}
+        <aside className="lg:w-1/3 p-6 sm:p-8 border-b lg:border-b-0 lg:border-r border-card bg-bg lg:bg-transparent">
+          <div className="space-y-6">
+            <Contact />
+            <Expertise />
+            <Skills />
+            <Education
+              name={educationData.name}
+              educations={educationData.educations}
+            />
+          </div>
+        </aside>
+
+        {/* Main content */}
+        <main className="lg:w-2/3 p-6 sm:p-8">
+          <div className="space-y-8">
+            <Highlights
+              name={highlightsData.name}
+              highlights={highlightsData.highlights}
+            />
+            <Experience name={experienceData.name} jobs={experienceData.jobs} />
+          </div>
+        </main>
+      </div>
+    </div>
+  );
 }

@@ -1,17 +1,17 @@
-import Job from './Job.jsx';
+import Job from "./Job.jsx";
 
-export default function Experience ({ name, jobs }) {
-    return (
-        <>
-            <h2 className="text-lg font-poppins font-bold text-top-color">{ name }</h2>
-            <div className="border-2 w-20 border-top-color my-3"></div>
-            <div className="flex flex-col">
-            {
-                jobs.map((job, key) => {
-                    return <Job key={key} job={job}/>;
-                })
-            }
-            </div>
-        </>
-    );
+export default function Experience({ name, jobs }) {
+  return (
+    <section>
+      <h2 className="text-xl font-poppins font-bold text-accent mb-2">
+        {name}
+      </h2>
+      <div className="w-16 h-0.5 bg-accent mb-6"></div>
+      <div className="space-y-8">
+        {jobs.map((job, key) => (
+          <Job key={key} job={job} />
+        ))}
+      </div>
+    </section>
+  );
 }
