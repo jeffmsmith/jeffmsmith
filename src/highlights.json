@@ -1,8 +1,14 @@
 {
-    "name": "Qualification Highlights",
-    "highlights": [
-        "Quality and result oriented Lead Software Developer with expertise in C#, JavaScript, TypeScript, NodeJS, ReactJS, T-SQL, Git, and AWS implementations.",
-        "Full-stack applications developer with experience in front-end and back-end, SaaS applications, relational and document databases, and mobile (Android and iOS) applications.",
-        "26 years of software industry experience with 13 years as Senior Software Developer and Lead Software Developer and 12 years as QA and SDET."
-    ]
+  "name": "Qualification Highlights",
+  "highlights": [
+    "AI/LLM Platform Engineering: Multi-agent systems, agent orchestration, OpenAI-compatible APIs, tool calling / function calling, RAG, hybrid vector + full-text search, incremental embeddings, llama.cpp, MCP (Model Context Protocol), context management, agent memory",
+    "API Architecture and Development: Micro-services architectural design, REST, .NET, ASP.NET, GraphQL, WebSockets, Server-Sent Events (SSE), event-driven architecture, FastAPI, RabbitMQ, OpenAPI",
+    "Identity Management & Security: IAM, Cognito, Microsoft.Identity, OAuth2, OpenID Connect, SSO, JWT, SAML, API key authentication, encryption, HIPAA, HITRUST",
+    "Programming Languages: Python, TypeScript, JavaScript, C#, Ruby, Rust, Kotlin, Java",
+    "Front-End Development: React 19, TypeScript, Tailwind CSS, Material UI, real-time web applications, responsive design, accessibility, globalization, Vite, HTML5, CSS3, Node.js",
+    "Back-End Development: FastAPI, Uvicorn, Pydantic, SQLAlchemy 2.0 (async), ASP.NET, ServiceStack, Quartz.NET, Dapper.NET, RabbitMQ, MassTransit, OpenIddict, GraphQL, Swagger, Node.js, asyncpg",
+    "Cloud Services, Hosting, DevOps, CI/CD: AWS (EC2, RDS, IAM, SQS, SNS, EKS, Route53, S3, Lambda, Cognito, g5 GPU instances), Ansible, Terraform, Kubernetes, Git, Bitbucket, CircleCI, Linux, performance and cost analysis",
+    "Monitoring, Test Automation, and Scripting: pytest, Vitest, Playwright, Cypress, k6, Jest, Selenium, NUnit, Bash, PowerShell, Prometheus, Grafana, New Relic, Splunk, Postman",
+    "Databases: PostgreSQL, pgvector, JSONB, HNSW indexing, Microsoft SQL Server, MongoDB, MariaDB, DynamoDB, data modeling, SQL, NoSQL"
+  ]
 }

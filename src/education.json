@@ -1,45 +1,50 @@
 {
-    "name": "Vocation Education",
-    "educations": [
-        {
-            "school": "Philip Burton via Udemy.com",
-            "course": "70-461, 761: Querying Microsoft SQL Server with Transact-SQL",
-            "completionYear": "2023"
-        },
-        {
-            "school": "Stephen Grider via Udemy",
-            "course": "Modern React with Redux",
-            "completionYear": "2022"
-        },
-        {
-            "school": "Dmitri Nesteruk via Udemy",
-            "course": "Design Patterns in C#,",
-            "completionYear": "2021"
-        },
-        {
-            "school": "Stephen Grider via Udemy",
-            "course": "Docker and Kubernetes: The Complete Guide,",
-            "completionYear": "2020"
-        },
-        {
-            "school": "A Cloud Guru via Udemy",
-            "course": "AWS Certified Solutions Architect - Associate",
-            "completionYear": "2018"
-        },
-        {
-            "school": "Rice University via Coursera",
-            "course": "An Introduction to Interactive Programming in Python",
-            "completionYear": "2012"
-        },
-        {
-            "school": "Portland Community College",
-            "course": "C# Programming I & II",
-            "completionYear": "2008"
-        },
-        {
-            "school": "University of Washington Extension",
-            "course": "Quality Assurance & Quality Control",
-            "completionYear": "2007"
-        }
-    ]
+  "name": "Education",
+  "educations": [
+    {
+      "school": "Jan Schaffranek via Udemy.com",
+      "course": "Rust for Programmers",
+      "completionYear": "2026"
+    },
+    {
+      "school": "Phil Burton via Udemy.com",
+      "course": "70-461, 761: Querying Microsoft SQL Server with Transact-SQL",
+      "completionYear": "2023"
+    },
+    {
+      "school": "Stephen Grider via Udemy.com",
+      "course": "Modern React with Redux",
+      "completionYear": "2022"
+    },
+    {
+      "school": "Dmitri Nesteruk via Udemy.com",
+      "course": "Design Patterns in C#",
+      "completionYear": "2021"
+    },
+    {
+      "school": "Stephen Grider via Udemy.com",
+      "course": "Docker and Kubernetes: The Complete Guide",
+      "completionYear": "2020"
+    },
+    {
+      "school": "Pluralsight via Udemy.com",
+      "course": "AWS Certified Solutions Architect – Associate",
+      "completionYear": "2018"
+    },
+    {
+      "school": "Rice University via Coursera.org",
+      "course": "An Introduction to Interactive Programming in Python",
+      "completionYear": "2012"
+    },
+    {
+      "school": "Portland Community College, PCC Online",
+      "course": "C# Programming I & II",
+      "completionYear": "2008"
+    },
+    {
+      "school": "University of Washington Extension, Seattle, WA",
+      "course": "Quality Assurance & Quality Control",
+      "completionYear": "2007"
+    }
+  ]
 }

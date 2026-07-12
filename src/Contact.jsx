@@ -6,7 +6,7 @@ export default function Contact() {
       </h2>
       <div className="w-16 h-0.5 bg-accent mb-4"></div>
 
-      <div className="space-y-3">
+      <div className="space-y-2">
         <a
           href="https://www.linkedin.com/in/jeff-m-smith/"
           target="_blank"

@@ -1,114 +1,58 @@
 {
-    "name": "Professional Experience",
-    "jobs": [
-        {
-            "title": "Lead Software Developer",
-            "employer": "WebMD Health Services",
-            "location": "Portland, OR",
-            "duration": "10/2018 - 1/2026",
-            "accomplishments": [
-                "Provided primary lead developer duties for two on-shore teams and three off-shore teams.",
-                "Provided developer and QA training via in-person and recorded classes, robust documentation, mob programming, and one-on-one coaching.",
-                "Presented with an Open Boarders Award in 2019 for outstanding work with teams in India, Argentina, Vietnam, and others.",
-                "Designed and implemented a telehealth coaching tool using the Zoom API, .NET 8, ReactJS, Material UI, and RabbitMq.",
-                "Designed and implemented a robust API to run multiple health improvement related products that evaluated participants activities over period of time to reach a customized or preset goal. Integrated the health goal API with multiple NodeJS and ReactJS products.",
-                "Integrated, refactored, and maintained device data from external sources; including GoogleFit, Apple HealthKit, Garmin, My Fitness Pal, Strava, Runkeeper, Omron, and others.",
-                "Presented an AI / machine learning sorting system proof-of-concept to optimize the best possible content recommendations to improve a person's health.",
-                "Designed and implemented a custom .NET OAuth2 identity provider service API using the OpenIddict and Microsoft.Identity libraries.",
-                "Maintained and improved a steps tracking competition product where new features were added; such as an email invites for team members, leader boards, translations for 18 languages, and many other performance improvements, third-party device integration and features."
-            ]
-        },
-        {
-            "title": "Team Lead",
-            "employer": "ShiftWise, Inc.",
-            "location": "Portland, OR",
-            "duration": "10/2017 - 8/2018",
-            "accomplishments": [
-                "Designed and maintained an AWS micro-service immutable infrastructure using HashiCorp Terraform, bash scripts, GitHub, and TravisCI.",
-                "Initiated and managed three teams of five people using Agile Scrum and Kanban.",
-                "Reviewed, assessed, and interviewed over twenty applicants resulting in the majority of the current staff.",
-                "Organized a project to decommission and replace a major component (HashiCorp Atlas) of the CI/CD pipeline while keeping zero-downtime deployments uninterrupted.",
-                "Designed, implemented, and released multiple feature sets related to security, authentication, authorization, rates, billing, scheduling, job matching, and many other core business related features.",
-                "Organized and contributed to refactoring document storage data access layer tools across 13 micro-services using JasperFX/Marten.",
-                "Consolidated functionality across 13 micro-services into multiple NuGet repositories hosted on Artifactory.",
-                "Participated in design and implementation strategies related to AWS fleet-management, AWS cost reduction, messaging, document store data access, performance and availability, namespace and class structures, code quality, continuous integration, continuous delivery, and automated test coverage."
-            ]
-        },
-        {
-            "title": "Software Developer",
-            "employer": "ShiftWise, Inc.",
-            "location": "Portland, OR",
-            "duration": "6/2013 - 10/2017",
-            "accomplishments": [
-                "Developed an Android and an iOS application using C#, Xamarin, and Xcode.",
-                "Developed web applications with JavaScript, AngularJS, angular-material, npm, and Jasmine.",
-                "Developed service applications with C#, .NET Core, ServiceStack, RabbitMq, and AWS technologies (VPC, DynamoDB, RDS, SQS, SNS, Lambda, and S3).",
-                "Developed database applications with BSON (MongoDB), T-SQL (Microsoft SQL Server or Postgres), and JSON-B (Postgres).",
-                "Implemented permissions based security for both the front-end and backend components across 13 micro-services.",
-                "Fixed defects in legacy web based applications using ASP.NET, C#, JavaScript/JQuery, and MS SQL.",
-                "Provided Tier III support for issues found in the field that required immediate patches or data changes in production.",
-                "Maintained and developed automated UI and web service tests using FluentAssertions, NUnit, Selenium, C#, and Ruby.",
-                "Represented ShiftWise software development at social events (Open Space and in-house recruiting events)."
-            ]
-        },
-        {
-            "title": "QA Analyst II",
-            "employer": "ADP Dealership Services",
-            "location": "Portland, OR",
-            "duration": "3/2012 - 6/2013",
-            "accomplishments": [
-                "Created, managed, and delegated test plans for multiple supported versions of a third-party telephony client/server application integrated with locally developed SaaS web/application/database application suite.",
-                "Setup and tested with Cisco and BroadSoft call management applications and phone systems.",
-                "Collaborated with agile sprint teams in the US and Britain including multiple daily scrum meetings, sprint planning, reviews and retrospectives using TFS, Visual Studio 2012, Live Meeting and OneNote.",
-                "Created and maintained 10 to 20 virtual machines and/or templates for QA, Integration, and Staging environments using vSphere.",
-                "Created custom test case and bug tracking reports for sprint reviews and upon request of Product Owners/Product Managers."
-            ]
-        },
-        {
-            "title": "Sr. QA Engineer/Lead",
-            "employer": "Giftango Corporation",
-            "location": "Portland, OR",
-            "duration": "2/2011 - 3/2012",
-            "accomplishments": [
-                "Designed and developed automated test suites using C#, MSTest and Selenium for stored value/gift card processing services and websites.",
-                "Managed User Stories, Tasks, Test Cases, Test Suites using TFS (Team Foundation Server) and Microsoft Test Manager.",
-                "Provided professional consultation for all quality analysis management, planning and effort.",
-                "Submitted, researched, and validated Bug work items in TFS.",
-                "Maintained multiple test environments (both client and server environments) using VMWare.",
-                "Executed minimal acceptance test suites against staging and production (nightly) deployments on a weekly basis.",
-                "Performed Globalization, PCI, and multi-browser testing."
-            ]
-        },
-        {
-            "title": "QA Analyst",
-            "employer": "Fiserv",
-            "location": "Hillsboro, OR",
-            "duration": "2/2008 - 2/2011",
-            "accomplishments": [
-                "Designed and developed automated test suites using C#, NUnit and WatiN for online banking applications.",
-                "Setup Continuous Integration using CrusieControl.NET and PowerShell for automatically triggering product installation and test execution against multiple virtual-server environments.",
-                "Developed and maintained a Quality Center API application in C# using XSLT that allows NUnit tests to be automatically uploaded into Quality Center.",
-                "Core automation team member involved in setting standards and processes for my department’s automation development.",
-                "Regularly tested and maintain multi-server environments running online banking software.",
-                "Worked with architects and senior engineers to research, develop and automate tests for a new SOA based product.",
-                "Provided expertise and guidance to develop internal Knowledge Base.",
-                "Traveled to India to train geographically diverse QA and development teams."
-            ]
-        },
-        {
-            "title": "Software Test Engineer",
-            "employer": "Intellitax Software Solutions",
-            "location": "Bellevue, WA",
-            "duration": "11/2001 - 2/2008",
-            "accomplishments": [
-                "Constructed test plans and test cases from a variety of sources to provide an efficient amount of testing over a numerous-product, client-to-server scope (System Testing). This included, but was not limited to company fees, bank loan programs, client software and multi-office managing suites.",
-                "Focus of testing on the 30+ server Filing Center that included SQL 2005, JBoss, Tomcat, IIS, BigIP, and basic application servers running Win2k3 Server.",
-                "Solely provide compliance testing and test procedures for largest banking partner- the company’s largest single source of income providing ~80% of the bank services.",
-                "Identify and relay software defects to development, product management, and external partners. Verify and release hot-fixes to production during live operation.",
-                "Designed and implemented two versions of a fully integrated web-based CRM system in cooperation with a team of four.",
-                "Produced professional level software requirements and specifications for multiple internal products including the CRM System and Knowledge Base.",
-                "Managed a team of four to develop and maintain a knowledge base that was 1200+ articles for both internal and public viewing."
-            ]
-        }
-    ]
+  "name": "Professional Experience",
+  "jobs": [
+    {
+      "title": "Founder | Principal AI Engineer",
+      "employer": "Code Smiths LLC",
+      "location": "Portland, OR",
+      "duration": "03/2019 – Present",
+      "accomplishments": [
+        "Architected, built, and production-deployed a multi-agent collaborative chat platform under Code Smiths LLC: FastAPI + WebSockets, React 19 + TypeScript, PostgreSQL 16 + pgvector, hybrid vector/full-text RAG, and an OpenAI-compatible /v1 API for IDE clients (Zed) with full room persistence and multi-agent routing.",
+        "Implemented multi-agent orchestration with per-agent LLM configs, personalities, @mention routing, tool-calling lifecycle (tool call → result → agent follow-up), and shared vector memory across agents in a single conversation room.",
+        "Built local LLM inference stack with llama.cpp on CUDA GPUs (role-specialized models, optimized launch configurations); embedding pipeline via EmbeddingGemma with incremental embedding and HNSW-indexed vector store.",
+        "Deployed to AWS with Cognito OIDC (Google federation), control-plane on EC2, g5 Spot GPU instances for inference, Ansible automation, API-key auth for external tools, and cost-aware start/stop of GPU resources.",
+        "Maintained 760+ automated tests (pytest, Vitest, Playwright E2E), `mypy --strict` / ruff zero-error policy, and 79%+ backend test coverage.",
+        "Founded partnership LLC in 2019; provided software design, development, hosting, and consultation for non-profit and small-business clients.",
+        "Delivered consultation, technical review, and recommendations for four non-profit support centers on a custom client management application.",
+        "Developed and hosted PHP/Angular/MariaDB applications on AWS (Route53, EC2, IAM, S3); completed 25 fixes, security updates, and feature requests via Kanban workflow."
+      ]
+    },
+    {
+      "title": "Lead Software Developer | Senior Software Developer",
+      "employer": "WebMD Health Services",
+      "location": "Portland, OR",
+      "duration": "10/2018 – 01/2026",
+      "accomplishments": [
+        "Provided primary lead developer services for two on-shore teams and three off-shore teams, managing direct reports and ensuring project alignment with strategic direction and operational excellence.",
+        "Designed Jira story templates and CSV sub-task import workflows for offshore teams in India and Vietnam, enabling consistent delivery across timezone gaps on thousands of stories.",
+        "Designed and implemented a custom .NET OAuth2 identity management service API using OpenIddict and Microsoft.Identity, ensuring secure authentication, authorization, and resource access management.",
+        "Delivered comprehensive software engineering training through in-person and recorded classes, robust documentation, mob programming, and pair programming, acting as a mentor to foster team growth.",
+        "Presented with an Open Borders Award in 2019 for outstanding work with teams internationally.",
+        "Designed and implemented a telehealth coaching tool using the Zoom API, .NET 8, ReactJS, Material UI, and RabbitMQ.",
+        "Designed and implemented a robust API to run multiple health improvement products that evaluated participants' activities over time to reach customized or preset goals; integrated with multiple Node.js and ReactJS products.",
+        "Integrated, refactored, and maintained device data from external sources, including Google Fit, Apple HealthKit, and Garmin.",
+        "Presented an AI / machine learning sorting system proof-of-concept to optimize content recommendations for health improvement.",
+        "Maintained and improved a step-tracking competition product with team management, leaderboards, translations for 18 languages, and third-party device integration."
+      ]
+    },
+    {
+      "title": "Team Lead | Software Developer",
+      "employer": "Shiftwise",
+      "location": "Portland, OR",
+      "duration": "06/2013 – 08/2018",
+      "accomplishments": [
+        "Designed and maintained an AWS micro-service immutable infrastructure using HashiCorp Terraform, bash scripts, GitHub, and TravisCI.",
+        "Implemented permissions-based identity management across 13 micro-services.",
+        "Built and managed three teams of five people using Agile Scrum and Kanban.",
+        "Organized a project to decommission and replace a major CI/CD pipeline component (HashiCorp Atlas) while maintaining zero-downtime deployments.",
+        "Designed, implemented, and released multiple feature sets related to security, authentication, authorization, rates, billing, scheduling, and job matching.",
+        "Participated in design and implementation strategies for AWS fleet management, cost reduction, messaging, document store access, performance, CI/CD, and automated test coverage.",
+        "Contributed to mobile development projects on Android and iOS using C#, Xamarin, and Xcode.",
+        "Provided front-end development with JavaScript, AngularJS, angular-material, npm, and Jasmine.",
+        "Developed service applications with C#, .NET Core, ServiceStack, RabbitMQ, and AWS (VPC, DynamoDB, RDS, SQS, SNS, Lambda, S3).",
+        "Developed database applications with MongoDB, Microsoft SQL Server (T-SQL), and PostgreSQL (JSONB).",
+        "Maintained and developed automated UI and web service tests using FluentAssertions, NUnit, Selenium, C#, and Ruby."
+      ]
+    }
+  ]
 }
