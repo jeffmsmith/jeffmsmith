@@ -49,7 +49,7 @@ export default function TopContent({ onToggle, isDark }) {
           </svg>
         </a>
         <a
-          href="https://github.com/jeffmsmith/"
+          href="https://github.com/jeffmsmith"
           target="_blank"
           rel="noopener noreferrer"
           className="p-2 rounded-lg hover:bg-accent-dim transition-colors"
@@ -68,12 +68,9 @@ export default function TopContent({ onToggle, isDark }) {
         </a>
 
         {/* Print link */}
-        <a
-          href="#"
-          onClick={(e) => {
-            e.preventDefault();
-            window.print();
-          }}
+        <button
+          type="button"
+          onClick={() => window.print()}
           className="p-2 rounded-lg hover:bg-accent-dim transition-colors"
           aria-label="Print resume"
         >
@@ -91,15 +88,12 @@ export default function TopContent({ onToggle, isDark }) {
             <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
             <rect x="6" y="14" width="12" height="8" />
           </svg>
-        </a>
+        </button>
 
         {/* Theme toggle */}
-        <a
-          href="#"
-          onClick={(e) => {
-            e.preventDefault();
-            onToggle();
-          }}
+        <button
+          type="button"
+          onClick={onToggle}
           className="p-2 rounded-lg hover:bg-accent-dim transition-colors"
           aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
         >
@@ -131,7 +125,7 @@ export default function TopContent({ onToggle, isDark }) {
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
             </svg>
           )}
-        </a>
+        </button>
       </div>
     </header>
   );

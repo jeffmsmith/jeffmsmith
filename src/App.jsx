@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useLayoutEffect } from "react";
 import TopContent from "./TopContent.jsx";
 import MainContent from "./MainContent.jsx";
 import PrintHeader from "./PrintHeader.jsx";
@@ -10,7 +10,7 @@ export default function App() {
     return window.matchMedia("(prefers-color-scheme: dark)").matches;
   });
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     document.documentElement.classList.toggle("dark", dark);
     localStorage.setItem("jeffmsmith-theme", dark ? "dark" : "light");
   }, [dark]);

@@ -27,7 +27,7 @@ export default function Contact() {
         </a>
 
         <a
-          href="https://github.com/jeffmsmith/"
+          href="https://github.com/jeffmsmith"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center gap-3 text-muted hover:text-accent"
